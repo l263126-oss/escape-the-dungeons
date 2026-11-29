@@ -3,12 +3,12 @@
 Programming Fundamentals Project, BSE-1C
 
  Group Members
-- [aleeza faisal] - [26l-3107]
-- [ruqayya sadaf] - [26l-3126]
-- [hibbah zafar] - [26l-3113]
+- aleeza faisal - 26l-3107
+- ruqayya sadaf - 26l-3126
+- hibbah zafar - 26l-3113
 
  About the Game
-[the player is trapped in a maze like dungeon.he has to pass a few hurdles and collect key to escape from the door.he only has three lives.]
+the player is trapped in a maze like dungeon.he has to pass a few hurdles and collect key to escape from the door.he only has three lives.
 
  Files
 - `main.cpp`: the game code
@@ -25,4 +25,4 @@ Programming Fundamentals Project, BSE-1C
 4. Or open the folder in CLion or VS Code with CMake and click Run.
 
  Controls
-- [e.g. W/A/S/D to move]
+- e.g. W/A/S/D to move
